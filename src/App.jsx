@@ -1,27 +1,27 @@
 import "./App.css";
+import ProfileCard from "./ProfileCard";
 
 function App() {
-  const name = "Aleyna K Sherin";
-  const course = "B.Tech CSE, 4th Year, VJEC Kannur";
-  const github = "https://github.com/aleyna6588";
-  const skills = ["JavaScript", "React", "TypeScript", "Machine Learning"];
-
   return (
-    <div className="card">
-      <h1>{name}</h1>
-      <p>{course}</p>
-      <p>2 + 3 = {2 + 3}</p>
+    <div>
+      <ProfileCard
+        name="Aleyna K Sherin"
+        image="https://i.pinimg.com/236x/f6/fc/f8/f6fcf8ad8b52516bf85d34c995347e02.jpg"
+        bio="CSE student interested in AI, machine learning and React."
+      />
 
-      <h3>Skills</h3>
-      <ul>
-        {skills.map((skill) => (
-          <li key={skill}>{skill}</li>
-        ))}
-      </ul>
+      <ProfileCard
+        name="Annie k sherin"
+        image="https://i.pinimg.com/736x/a4/ea/5f/a4ea5ff66d842122748084aeda8c672b.jpg"
+        bio="Frontend learner who loves clean UI."
+      />
 
-      <a href={github} target="_blank" rel="noreferrer">
-        View my GitHub
-      </a>
+      <ProfileCard
+        name="Your Friend"
+        image="https://i.pinimg.com/736x/8d/4a/01/8d4a017f29027c0561518efa34cde27e.jpg"
+        bio="life is chill."
+      />
+
     </div>
   );
 }

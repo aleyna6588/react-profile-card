@@ -1,19 +1,16 @@
-function ProfileCard({ name, course, skills, github }) {
+function ProfileCard({ name, image, bio = "No bio yet", role }) {
   return (
     <div className="card">
-      <h1>{name}</h1>
-      <p>{course}</p>
-
-      <h3>Skills</h3>
-      <ul>
-        {skills.map((skill) => (
-          <li key={skill}>{skill}</li>
-        ))}
-      </ul>
-
-      <a href={github} target="_blank" rel="noreferrer">
-        View GitHub
-      </a>
+      <img
+        src={image}
+        alt={name}
+        width="100"
+        height="100"
+        style={{ borderRadius: "50%", objectFit: "cover" }}
+      />
+      <h2>{name}</h2>
+      {role && <h3>{role}</h3>}
+      <p>{bio}</p>
     </div>
   );
 }
